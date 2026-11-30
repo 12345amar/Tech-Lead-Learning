@@ -910,6 +910,8 @@ Reply with your answers in this format: `1-B, 2-C, 3-A...`. I will evaluate your
 
 ## Progress record
 
+- Fresh guided study session restarted on 2026-11-30; learner intends to complete the full Day 2 session today.
+
 - Day 2 lesson started.
 - Assessment: pending.
 - Exercise code: pending review.
