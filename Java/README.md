@@ -50,10 +50,10 @@ The project will evolve as each relevant topic is learned. Do not introduce tool
 
 | Day | Topic | Status | Assessment | Notes |
 |---|---|---|---|---|
-| 1 | Java foundations, JDK/JRE/JVM, IDE setup, first program | Completed | 5/5 (100%) in each of 2 attempts | Learner confirmed Day 1 complete; see [Day 1](day-01/README.md) |
-| 2 | Variables, data types, type casting and operators | In progress | Pending | [Detailed lesson](day-02/README.md) |
-| 3 | Conditional statements and loops | Not started | Pending | |
-| 4 | Methods and parameter passing | Not started | Pending | |
+| 1 | Java foundations, JDK/JRE/JVM, IDE setup, first program | Completed | 5/5 (100%) in each of 2 attempts | [Day 1 notes](day-01/README.md) |
+| 2 | Variables, data types, type casting and operators | In progress | Pending | [Day 2 notes](day-02/README.md) |
+| 3 | Methods, overloading, constructors, classes, objects and encapsulation | Completed | Practical assignments reviewed; constructor quiz 3/3 | [Day 3 notes](day-03/README.md) |
+| 4 | Inheritance, method overriding and polymorphism | Not started | Pending | |
 | 5 | Arrays and strings | Not started | Pending | |
 
 ## How progress is tracked
@@ -75,6 +75,9 @@ Java/
     exercises/
       README.md
   day-02/
+    README.md
+  day-03/
+    README.md
   ...
   project/
 ```
