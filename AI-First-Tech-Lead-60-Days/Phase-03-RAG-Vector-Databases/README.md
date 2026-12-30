@@ -1,0 +1,19 @@
+# Phase 03 RAG Vector Databases
+
+Days 15–21: Embeddings, pgvector, document processing, semantic search and RAG.
+
+## Session notes
+
+Add one Markdown file per study session using `Day-XX-Topic.md`.
+
+## Weekly deliverables
+
+- [ ] Concepts and architecture notes completed
+- [ ] Hands-on implementation completed
+- [ ] Tests and debugging documented
+- [ ] Interview questions answered
+- [ ] Weekly assessment completed
+
+## Notes
+
+Session notes will be added here as we progress through the programme.
