@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+<title id="title">Node.js Day 04 data and workload handling</title>
+<desc id="desc">Diagram showing data flowing from a source through a readable stream and optional transform to a writable destination, with backpressure controlling flow; CPU work can use worker threads and external commands can use child processes. Memory monitoring observes the process.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<rect width="1200" height="690" fill="#f8fafc"/>
+<text x="600" y="54" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#0f172a">Node.js: Efficient Data &amp; Workload Handling</text>
+<text x="600" y="88" text-anchor="middle" font-family="Arial" font-size="17" fill="#475569">Day 04 — interview overview</text>
+<rect x="55" y="155" width="190" height="105" rx="15" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="150" y="195" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#1e3a8a">Source</text><text x="150" y="225" text-anchor="middle" font-family="Arial" font-size="16" fill="#1e40af">File / Network</text>
+<rect x="330" y="155" width="210" height="105" rx="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="435" y="195" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#14532d">Readable</text><text x="435" y="225" text-anchor="middle" font-family="Arial" font-size="16" fill="#166534">Stream chunks</text>
+<rect x="625" y="155" width="190" height="105" rx="15" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="720" y="195" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#78350f">Transform</text><text x="720" y="225" text-anchor="middle" font-family="Arial" font-size="16" fill="#92400e">Optional processing</text>
+<rect x="900" y="155" width="245" height="105" rx="15" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="1022" y="195" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#4c1d95">Writable</text><text x="1022" y="225" text-anchor="middle" font-family="Arial" font-size="16" fill="#5b21b6">Destination</text>
+<path d="M245 207 H320 M540 207 H615 M815 207 H890" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="390" y="310" width="420" height="88" rx="15" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="600" y="345" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#7f1d1d">Backpressure</text><text x="600" y="374" text-anchor="middle" font-family="Arial" font-size="16" fill="#991b1b">Controls flow when the consumer is slower</text>
+<path d="M1020 265 V285 H810 V354" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M390 354 H435 V270" stroke="#dc2626" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<rect x="80" y="475" width="300" height="125" rx="15" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="230" y="515" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#0c4a6e">Worker Threads</text><text x="230" y="548" text-anchor="middle" font-family="Arial" font-size="16" fill="#075985">CPU-intensive JavaScript</text><text x="230" y="574" text-anchor="middle" font-family="Arial" font-size="15" fill="#075985">Separate threads</text>
+<rect x="450" y="475" width="300" height="125" rx="15" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="600" y="515" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#1e293b">Child Processes</text><text x="600" y="548" text-anchor="middle" font-family="Arial" font-size="16" fill="#334155">External commands / isolation</text><text x="600" y="574" text-anchor="middle" font-family="Arial" font-size="15" fill="#334155">Separate OS processes</text>
+<rect x="820" y="475" width="300" height="125" rx="15" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<text x="970" y="515" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#831843">Memory Monitoring</text><text x="970" y="548" text-anchor="middle" font-family="Arial" font-size="16" fill="#9d174d">Heap, RSS, Buffers</text><text x="970" y="574" text-anchor="middle" font-family="Arial" font-size="15" fill="#9d174d">Detect sustained growth</text>
+<text x="600" y="650" text-anchor="middle" font-family="Arial" font-size="15" fill="#64748b">Buffers represent binary data held in memory; streams move data incrementally.</text>
+</svg>
