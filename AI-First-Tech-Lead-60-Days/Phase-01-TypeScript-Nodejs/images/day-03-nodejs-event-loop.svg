@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Node.js simplified event loop architecture</title>
+  <desc id="desc">JavaScript call stack and synchronous execution, asynchronous work through Node.js APIs, the event loop phases, and callback queues.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+    <style>
+      .box{fill:#f8fafc;stroke:#334155;stroke-width:2;rx:14}
+      .queue{fill:#eff6ff;stroke:#2563eb;stroke-width:2;rx:14}
+      .phase{fill:#ecfdf5;stroke:#047857;stroke-width:2;rx:12}
+      .title{font:700 23px Arial,sans-serif;fill:#0f172a}
+      .label{font:600 18px Arial,sans-serif;fill:#0f172a}
+      .small{font:15px Arial,sans-serif;fill:#334155}
+      .arrow{stroke:#334155;stroke-width:2.2;fill:none;marker-end:url(#arrow)}
+      .dash{stroke-dasharray:7 6}
+    </style>
+  </defs>
+  <rect width="1100" height="620" fill="#ffffff"/>
+  <text x="550" y="42" text-anchor="middle" class="title">Node.js — simplified execution model</text>
+
+  <rect x="55" y="90" width="270" height="115" class="box"/>
+  <text x="190" y="130" text-anchor="middle" class="label">JavaScript Call Stack</text>
+  <text x="190" y="160" text-anchor="middle" class="small">Runs synchronous JS</text>
+  <text x="190" y="183" text-anchor="middle" class="small">One main JS thread</text>
+
+  <rect x="415" y="90" width="270" height="115" class="box"/>
+  <text x="550" y="130" text-anchor="middle" class="label">Node.js / OS APIs</text>
+  <text x="550" y="160" text-anchor="middle" class="small">I/O, timers, networking</text>
+  <text x="550" y="183" text-anchor="middle" class="small">Some work uses libuv pool</text>
+
+  <rect x="775" y="90" width="270" height="115" class="queue"/>
+  <text x="910" y="130" text-anchor="middle" class="label">Callback Queues</text>
+  <text x="910" y="160" text-anchor="middle" class="small">Eligible callbacks wait</text>
+  <text x="910" y="183" text-anchor="middle" class="small">until JS can run them</text>
+
+  <path d="M325 147 H410" class="arrow"/>
+  <path d="M685 147 H770" class="arrow"/>
+  <path d="M910 205 V250 H190 V210" class="arrow"/>
+  <text x="550" y="240" text-anchor="middle" class="small">Callbacks execute on the JavaScript thread when the stack is available</text>
+
+  <rect x="55" y="300" width="990" height="250" class="phase"/>
+  <text x="550" y="338" text-anchor="middle" class="title">Event Loop phases (simplified)</text>
+
+  <rect x="90" y="375" width="170" height="90" class="box"/>
+  <text x="175" y="411" text-anchor="middle" class="label">Timers</text>
+  <text x="175" y="439" text-anchor="middle" class="small">setTimeout</text>
+
+  <rect x="285" y="375" width="170" height="90" class="box"/>
+  <text x="370" y="411" text-anchor="middle" class="label">Pending</text>
+  <text x="370" y="439" text-anchor="middle" class="small">callbacks</text>
+
+  <rect x="480" y="375" width="170" height="90" class="box"/>
+  <text x="565" y="411" text-anchor="middle" class="label">Poll</text>
+  <text x="565" y="439" text-anchor="middle" class="small">I/O callbacks</text>
+
+  <rect x="675" y="375" width="170" height="90" class="box"/>
+  <text x="760" y="411" text-anchor="middle" class="label">Check</text>
+  <text x="760" y="439" text-anchor="middle" class="small">setImmediate</text>
+
+  <rect x="870" y="375" width="140" height="90" class="box"/>
+  <text x="940" y="411" text-anchor="middle" class="label">Close</text>
+  <text x="940" y="439" text-anchor="middle" class="small">callbacks</text>
+
+  <path d="M260 420 H280" class="arrow"/>
+  <path d="M455 420 H475" class="arrow"/>
+  <path d="M650 420 H670" class="arrow"/>
+  <path d="M845 420 H865" class="arrow"/>
+  <path d="M940 470 V500 H175 V470" class="arrow"/>
+  <text x="550" y="530" text-anchor="middle" class="small">The loop repeats while the process has work to perform</text>
+
+  <text x="550" y="590" text-anchor="middle" class="small">Simplified conceptual diagram — not a complete representation of every runtime queue or scheduling rule</text>
+</svg>
