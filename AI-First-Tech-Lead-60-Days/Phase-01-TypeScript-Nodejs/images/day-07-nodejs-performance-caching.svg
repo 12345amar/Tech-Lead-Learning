@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Node.js API performance and cache-aside architecture</title>
+<desc id="desc">Clients send requests through a load balancer to Node.js Express instances. The service checks Redis first. Cache hits return quickly; cache misses read the database and populate Redis with a TTL. Monitoring observes latency, throughput, CPU and memory.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker></defs>
+<rect width="1200" height="760" fill="#f8fafc"/>
+<text x="600" y="50" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#0f172a">Node.js API Performance — Cache Aside</text>
+<text x="600" y="82" text-anchor="middle" font-family="Arial" font-size="17" fill="#475569">Fast cache hits • Controlled database access • Scalable instances</text>
+<rect x="55" y="145" width="170" height="90" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="140" y="182" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#1e3a8a">Clients</text><text x="140" y="208" text-anchor="middle" font-family="Arial" font-size="15" fill="#1e40af">HTTP requests</text>
+<rect x="300" y="145" width="190" height="90" rx="14" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+<text x="395" y="182" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#312e81">Load Balancer</text><text x="395" y="208" text-anchor="middle" font-family="Arial" font-size="15" fill="#3730a3">Healthy instances</text>
+<rect x="565" y="145" width="230" height="90" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="680" y="182" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#14532d">Node.js / Express</text><text x="680" y="208" text-anchor="middle" font-family="Arial" font-size="15" fill="#166534">Stateless API</text>
+<rect x="870" y="145" width="270" height="90" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+<text x="1005" y="182" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#831843">Redis Cache</text><text x="1005" y="208" text-anchor="middle" font-family="Arial" font-size="15" fill="#9d174d">GET / SET with TTL</text>
+<path d="M225 190 H290 M490 190 H555 M795 190 H860" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="870" y="365" width="270" height="100" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="1005" y="405" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#78350f">Database</text><text x="1005" y="435" text-anchor="middle" font-family="Arial" font-size="15" fill="#92400e">Query on cache miss</text>
+<path d="M1005 235 V355" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<text x="1020" y="295" font-family="Arial" font-size="15" fill="#334155">Miss</text>
+<path d="M870 415 H820 V280 H1005 V245" stroke="#16a34a" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="845" y="395" text-anchor="end" font-family="Arial" font-size="15" fill="#166534">Store result + TTL</text>
+<path d="M870 190 H820 V280 H680 V245" stroke="#16a34a" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<text x="825" y="265" text-anchor="middle" font-family="Arial" font-size="15" fill="#166534">Hit / return</text>
+<rect x="65" y="545" width="330" height="112" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="230" y="585" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#0c4a6e">Measure</text><text x="230" y="617" text-anchor="middle" font-family="Arial" font-size="16" fill="#075985">Latency • Throughput</text><text x="230" y="640" text-anchor="middle" font-family="Arial" font-size="16" fill="#075985">CPU • Memory</text>
+<rect x="435" y="545" width="330" height="112" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text x="600" y="585" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#4c1d95">Optimise</text><text x="600" y="617" text-anchor="middle" font-family="Arial" font-size="16" fill="#5b21b6">Pagination • Indexes</text><text x="600" y="640" text-anchor="middle" font-family="Arial" font-size="16" fill="#5b21b6">Pools • Async I/O</text>
+<rect x="805" y="545" width="330" height="112" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="970" y="585" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#7f1d1d">Scale &amp; Validate</text><text x="970" y="617" text-anchor="middle" font-family="Arial" font-size="16" fill="#991b1b">More stateless instances</text><text x="970" y="640" text-anchor="middle" font-family="Arial" font-size="16" fill="#991b1b">Load tests • Monitoring</text>
+<text x="600" y="710" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#334155">Measure → Find bottleneck → Optimise → Load-test → Monitor</text>
+</svg>
